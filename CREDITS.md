@@ -100,3 +100,5 @@
 | §eTorches§8-§eReimagined§0_§8[v1.10]§0.zip | [Modrinth](https://modrinth.com/project/pfnQDIWs/version/8LDDztpb) |
 
 Мебель Macaw’s Furniture создали Sketch Macaw и Peachy Macaw, суда PeterWolf’s Boats and Ships — Piotrek. Источник ратуши и текст Apache-2.0 включены в архив. Лицензии отдельных модулей, настройки и дополнительные источники находятся в overrides. Для Independent Villagers указан авторский канал.
+
+Экспедиция «Сорванный обряд» входит в собственный модуль сборки «Сельские заказы» (village_orders 0.6.1+26.3). Катакомбы предоставляет Better Archeology, указанный в таблице выше.
